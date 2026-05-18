@@ -1,0 +1,7 @@
+{
+  "language": "id",
+  "max_sentences": 2,
+  "system_instructions": "isilah dengan ekspetasi anda untuk perilaku chatbotnya",
+  "fallback_response": "Mohon maaf, untuk permintaan yang kamu ajukan masih belum dapat di proses karena kategori tersebut masih belum tersedia.",
+  "reply_style": "singkat"
+}

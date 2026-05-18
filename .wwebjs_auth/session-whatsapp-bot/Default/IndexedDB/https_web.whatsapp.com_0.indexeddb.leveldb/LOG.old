@@ -1,0 +1,42 @@
+2026/05/18-11:41:11.604 7758 Reusing MANIFEST C:\Users\Tasyaufy syaa\OneDrive\ドキュメント\praktikum ai\.wwebjs_auth\session-whatsapp-bot\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/05/18-11:41:11.605 7758 Recovering log #175
+2026/05/18-11:41:11.626 7758 Reusing old log C:\Users\Tasyaufy syaa\OneDrive\ドキュメント\praktikum ai\.wwebjs_auth\session-whatsapp-bot\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000175.log 
+2026/05/18-11:42:23.740 4370 Level-0 table #182: started
+2026/05/18-11:42:23.771 4370 Level-0 table #182: 1102023 bytes OK
+2026/05/18-11:42:23.774 4370 Delete type=0 #175
+2026/05/18-11:42:29.465 73a8 Compacting 1@1 + 3@2 files
+2026/05/18-11:42:29.563 73a8 Generated table #183@1: 77649 keys, 2224250 bytes
+2026/05/18-11:42:29.592 73a8 Generated table #184@1: 22397 keys, 2223208 bytes
+2026/05/18-11:42:29.613 73a8 Generated table #185@1: 11771 keys, 1921916 bytes
+2026/05/18-11:42:29.613 73a8 Compacted 1@1 + 3@2 files => 6369374 bytes
+2026/05/18-11:42:29.614 73a8 compacted to: files[ 0 0 3 0 0 0 0 ]
+2026/05/18-11:42:29.614 73a8 Delete type=2 #177
+2026/05/18-11:42:29.614 73a8 Delete type=2 #178
+2026/05/18-11:42:29.614 73a8 Delete type=2 #179
+2026/05/18-11:42:29.614 73a8 Delete type=2 #182
+2026/05/18-11:43:18.756 73a8 Level-0 table #187: started
+2026/05/18-11:43:18.777 73a8 Level-0 table #187: 1482043 bytes OK
+2026/05/18-11:43:18.779 73a8 Delete type=0 #181
+2026/05/18-11:43:18.789 73a8 Compacting 1@1 + 3@2 files
+2026/05/18-11:43:18.840 73a8 Generated table #188@1: 76721 keys, 2224585 bytes
+2026/05/18-11:43:18.868 73a8 Generated table #189@1: 24630 keys, 2230508 bytes
+2026/05/18-11:43:18.887 73a8 Generated table #190@1: 11769 keys, 1799451 bytes
+2026/05/18-11:43:18.888 73a8 Compacted 1@1 + 3@2 files => 6254544 bytes
+2026/05/18-11:43:18.888 73a8 compacted to: files[ 0 0 3 0 0 0 0 ]
+2026/05/18-11:43:18.889 73a8 Delete type=2 #183
+2026/05/18-11:43:18.889 73a8 Delete type=2 #184
+2026/05/18-11:43:18.889 73a8 Delete type=2 #185
+2026/05/18-11:43:18.889 73a8 Delete type=2 #187
+2026/05/18-12:11:55.380 73a8 Level-0 table #192: started
+2026/05/18-12:11:55.404 73a8 Level-0 table #192: 1103739 bytes OK
+2026/05/18-12:11:55.406 73a8 Delete type=0 #186
+2026/05/18-12:11:55.415 73a8 Compacting 1@1 + 3@2 files
+2026/05/18-12:11:55.469 73a8 Generated table #193@1: 77422 keys, 2225237 bytes
+2026/05/18-12:11:55.497 73a8 Generated table #194@1: 23647 keys, 2230217 bytes
+2026/05/18-12:11:55.524 73a8 Generated table #195@1: 11861 keys, 1874323 bytes
+2026/05/18-12:11:55.524 73a8 Compacted 1@1 + 3@2 files => 6329777 bytes
+2026/05/18-12:11:55.525 73a8 compacted to: files[ 0 0 3 0 0 0 0 ]
+2026/05/18-12:11:55.525 73a8 Delete type=2 #188
+2026/05/18-12:11:55.525 73a8 Delete type=2 #189
+2026/05/18-12:11:55.525 73a8 Delete type=2 #190
+2026/05/18-12:11:55.525 73a8 Delete type=2 #192
